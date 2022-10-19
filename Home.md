@@ -1,5 +1,9 @@
 # html2md
 
+## Take a look at the [documentation](https://software-made-easy.github.io/html2md/)!
+
+---
+
 ## What does it do
 
 html2md is a rudimentary solution for HTML to Markdown conversion, implemented as a C++ single header.  
